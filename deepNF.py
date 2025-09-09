@@ -1,6 +1,6 @@
-from keras.models import Model
-from keras.optimizers import SGD
-from keras.layers import Input, Dense, concatenate
+from tensorflow.keras.models import Model
+from tensorflow.keras.optimizers.legacy import SGD
+from tensorflow.keras.layers import Input, Dense, concatenate
 # from keras import regularizers
 
 
